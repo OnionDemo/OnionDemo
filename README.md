@@ -37,6 +37,18 @@ JavaScript | Node.js | SQL | Git | REST APIs
 
 Generative AI | Agentic AI | AI-powered Automation
 
+## 🌍 Open Source Contributions & Community Leadership
+
+I'm passionate about contributing to open source communities, sharing technical knowledge, and helping organizations adopt cloud-native technologies.
+
+- **HashiCorp Community:** Founded the Seattle HashiCorp User Group, growing the community to more than 500 members.
+- **Technical Advocacy:** Delivered technical presentations, workshops, webinars, and knowledge-sharing sessions on Terraform, Vault, infrastructure automation, and cloud technologies.
+- **Knowledge Sharing:** Published technical articles and tutorials covering HashiCorp technologies, enterprise automation, and cloud infrastructure.
+- **Community Engagement:** Host and support technology meetups connecting developers, architects, and technology professionals.
+- **Open Source Ecosystem:** Advocate for open source adoption and practical implementation of infrastructure automation and cloud-native technologies.
+
+I'm particularly interested in collaborating on projects involving Terraform, Vault, cloud automation, developer tools, and AI-powered infrastructure.
+
 ## 🔭 Current Focus
 
 I'm continuously exploring technologies and building practical solutions around:
@@ -57,13 +69,13 @@ Here are some of the areas I'm working on and exploring:
 
 *Project repositories and demonstrations will be added as they become available.*
 
-## ✍️ Technical Writing & Community
+## ✍️ Technical Writing & Speaking
 
 I enjoy sharing technical knowledge, contributing to technology communities, and helping professionals learn and adopt emerging technologies.
 
 - **Medium:** [Technical Articles](https://medium.com/@tingli666)
 - **LinkedIn:** [Connect with me](https://www.linkedin.com/in/ting-li-48303124/)
-- **Community:** Former founder of the Seattle HashiCorp User Group, with more than 500 members.
+- **Community:** Founded the Seattle HashiCorp User Group, with more than 500 members.
 - **Speaking:** HashiConf, IBM TechXchange, technical webinars, and community presentations.
 
 ## 🤝 Let's Connect
